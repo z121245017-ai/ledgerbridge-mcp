@@ -1,0 +1,43 @@
+name: 'LedgerBridge Double-Entry & Statement Reconciliation CI Gate'
+description: 'Verify zero-cent BigInt double-entry balance across Beancount/hledger ledgers and reconcile bank, Alipay, or WeChat CSV fixtures offline.'
+author: 'z121245017-ai'
+
+branding:
+  icon: 'check-circle'
+  color: 'green'
+
+inputs:
+  paths:
+    description: 'Newline-, comma-, or space-separated files or directories scanned for .bean, .beancount, .journal, .hledger, and statement .csv files.'
+    required: false
+    default: '.'
+  transfer-window-hours:
+    description: 'Cross-account internal transfer matching window in hours when reconciling .csv statement files.'
+    required: false
+    default: '48'
+  refund-window-days:
+    description: 'Lookback window in days for linking partial or full refunds back to original purchases.'
+    required: false
+    default: '30'
+  export-output-dir:
+    description: 'Optional workspace-relative directory where reconciled .bean and .ofx artifacts are written.'
+    required: false
+    default: ''
+  ignore:
+    description: 'Comma-separated directory names skipped during recursive workspace discovery.'
+    required: false
+    default: 'node_modules,.git,dist,build,coverage,vendor'
+
+outputs:
+  scanned-files:
+    description: 'Total count of ledger and statement files inspected.'
+  unbalanced-files:
+    description: 'Count of ledger files containing non-zero trial balance or unbalanced postings.'
+  passed:
+    description: 'Boolean string ("true" or "false") indicating whether all inspected files satisfied exact BigInt zero-sum balance.'
+  report-json:
+    description: 'Structured JSON summary of verified ledgers and reconciled statement metrics.'
+
+runs:
+  using: 'node20'
+  main: 'bin/github-action.mjs'

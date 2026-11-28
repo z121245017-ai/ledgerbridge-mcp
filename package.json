@@ -1,0 +1,43 @@
+{
+  "name": "ledgerbridge-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency offline integer-cent multi-bank, Alipay (GB18030), WeChat Pay, and PDF statement reconciler, cross-account transfer deduplicator, refund netter, and OFX 2.2 / Beancount / hledger / YNAB / QIF double-entry MCP server, CLI, and GitHub Action.",
+  "type": "module",
+  "license": "MIT",
+  "author": "z121245017-ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/z121245017-ai/ledgerbridge-mcp.git"
+  },
+  "homepage": "https://github.com/z121245017-ai/ledgerbridge-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/z121245017-ai/ledgerbridge-mcp/issues"
+  },
+  "bin": {
+    "ledgerbridge-mcp": "./bin/ledgerbridge-mcp.mjs",
+    "ledgerbridge-action": "./bin/github-action.mjs"
+  },
+  "main": "./src/mcpServer.mjs",
+  "scripts": {
+    "start": "node ./bin/ledgerbridge-mcp.mjs",
+    "test": "node --test ./test/mcp.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "beancount",
+    "hledger",
+    "ofx",
+    "qif",
+    "ynab",
+    "plaintextaccounting",
+    "reconciliation",
+    "alipay",
+    "wechat-pay",
+    "double-entry",
+    "github-actions"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
