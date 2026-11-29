@@ -2,6 +2,10 @@
 
 [![z121245017-ai/ledgerbridge-mcp MCP server](https://glama.ai/mcp/servers/z121245017-ai/ledgerbridge-mcp/badges/score.svg)](https://glama.ai/mcp/servers/z121245017-ai/ledgerbridge-mcp)
 
+> - **Interactive Browser Sandbox (6 Tools, Zero Upload)**: **[https://z121245017-ai.github.io/try/](https://z121245017-ai.github.io/try/)** — Test NovaCraft's in-browser `BigInt`, SQL/CSV, and binary engines with `connect-src 'none'` network isolation.
+> - **Open-Core Edition Split**: This MIT repo provides the full local CLI, `stdio` MCP server, and `@v1` GitHub Action; the **LedgerBridge Pro** air-gapped single-file HTML reconciler is included in the **8-in-1 Offline Developer Suite**.
+> - **Self-Serve Commercial Checkout**: Unlock the **8-in-1 Offline Developer Suite (`$29.00`)** or individual studios (`$6.90–$9.90`) via Base `USDC` / BSC `USDT` at **[https://z121245017-ai.github.io/try/](https://z121245017-ai.github.io/try/)**.
+
 Zero-dependency, 100% offline **Model Context Protocol (`MCP`) Server**, **CLI**, and **GitHub Action** enabling AI coding and finance agents (Claude Desktop, Claude Code, Cursor, Windsurf, Antigravity) and pull-request CI pipelines to deterministically reconcile **Chase / Amex / Revolut / Wise / CMB bank CSVs**, **Alipay (`GB18030` 24-line header) CSVs**, **WeChat Pay CSVs** (including embedded `已部分退款(¥X.XX)` statuses), and **copy-pasted PDF statement text** using exact **`BigInt` integer-cent math** (`0` IEEE-754 floating-point drift)—deduplicating cross-account credit card repayments and wallet withdrawals, netting full/partial refunds, and exporting lossless **`OFX 2.2` XML**, **`Beancount` (`.bean`)**, **`hledger` (`.journal`)**, **`YNAB` Import `.csv`**, and **`QIF`**.
 
 ## MCP Tools Exposed (`stdio`)
